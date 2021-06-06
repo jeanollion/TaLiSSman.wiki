@@ -9,4 +9,5 @@ This will allow to improve robustness to loss of focus and to defects in flatnes
 TaLiSSman network is trained in a supervised way, which means labelled images<sup id="a1">[1](#f1)</sup> are required.
 We recommend to use a constitutive cytoplasmic fluorescent marker, that can be segmented using rule-driven algorithm (e.g. as in bacmman's [example dataset2](https://github.com/jeanollion/bacmman/wiki/Example-Datasets) configuration) and [manually curated](https://github.com/jeanollion/bacmman/wiki/Data-Curation).
 
-<b id="f1">1</b>Images with one distinct integer value per bacteria.[↩](#a1)
+---
+<b id="f1">1</b> Images with one distinct integer value per bacteria.[↩](#a1)
