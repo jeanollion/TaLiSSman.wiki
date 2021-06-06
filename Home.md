@@ -10,7 +10,7 @@ Segmentation of bacteria growing on agar-pads, imaged by de-focused transmitted 
 
 | Input transmitted-light Stack | Predicted EDM | Segmented Bacteria |
 | :---:         |          :---: |          :---: |
-| <img src="wiki/resources/inputStackREV.gif" width="400"> | <img src="wiki/resources/edm.png" width="400">    | <img src="wiki/resources/outputStackREV.gif" width="400"> |
+| <img src="https://github.com/jeanollion/TaLiSSman/wiki/resources/inputStackREV.gif" width="400"> | <img src="https://github.com/jeanollion/TaLiSSman/wiki/resources/edm.png" width="400">    | <img src="https://github.com/jeanollion/TaLiSSman/wiki/resources/outputStackREV.gif" width="400"> |
 
 ### Network architecture:
 - Based on U-net
