@@ -1,16 +1,16 @@
 # TaLiSSman: TrAnsmitted LIght Stack SegMentAtioN
 Segmentation of bacteria growing on agar-pads, imaged by de-focused transmitted light stacks
 
-## Introduction 
+## Introduction
 
 ### How it works
 - Expected input images are stacks of 2D images, with Z-axis last : Image = [batch, Y, X, Z]. We advise stacks of 5 slices with a 0.2µm step, in range [-0.6µm, -1.4µm] (relatively to the focal plane)
 - Segmentation is performed by regression of the Euclidean Distance Map (EDM).
-- This repository does not include the downstream watershed step to obtain labeled images. It is included with [bacmman software](https://github.com/jeanollion/bacmman), see instructions below. 
+- This repository does not include the downstream watershed step to obtain labeled images. It is included with [bacmman software](https://github.com/jeanollion/bacmman), see instructions below.
 
 | Input transmitted-light Stack | Predicted EDM | Segmented Bacteria |
 | :---:         |          :---: |          :---: |
-| <img src="assets/inputStackREV.gif" width="400"> | <img src="assets/edm.png" width="400">    | <img src="assets/outputStackREV.gif" width="400"> |
+| <img src="ressources/inputStackREV.gif" width="400"> | <img src="ressources/edm.png" width="400">    | <img src="ressources/outputStackREV.gif" width="400"> |
 
 ### Network architecture:
 - Based on U-net
