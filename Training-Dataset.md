@@ -6,7 +6,7 @@ For prediction we recommend stacks of 5 slices with a 0.2µm step, in range [-0.
 This will allow to improve robustness to loss of focus and to defects in flatness of the agar-pad thanks to a data augmentation step that selects randomly 5 slices with a 0.2µm within the 25 slices.
 
 ### Labels
-TaLiSSman network is trained in a supervised way, which means labelled images<sup id="a1">[1](#f1)</sup> are required.
+TaLiSSman network is trained in a supervised way, which means labelled images<sup name="a1">[1](#f1)</sup> are required.
 We recommend to use a constitutive cytoplasmic fluorescent marker, that can be segmented using rule-driven algorithm (e.g. as in bacmman's [example dataset2](https://github.com/jeanollion/bacmman/wiki/Example-Datasets) configuration) and [manually curated](https://github.com/jeanollion/bacmman/wiki/Data-Curation).
 
 
@@ -47,4 +47,4 @@ This will allow to improve robustness to loss of focus and to defects in flatnes
 We recommend to use a constitutive cytoplasmic fluorescent marker, that can be segmented using rule-driven algorithm (e.g. as in bacmman's [example dataset2](https://github.com/jeanollion/bacmman/wiki/Example-Datasets) configuration) and [manually curated](https://github.com/jeanollion/bacmman/wiki/Data-Curation).
 
 ---
-[<b id="f1">1</b>](#a1) Images with one distinct integer value per bacteria.
+[<b name="f1">1</b>](#a1) Images with one distinct integer value per bacteria.
