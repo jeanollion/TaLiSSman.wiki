@@ -20,7 +20,7 @@ Segmentation of bacteria growing on agar-pads, imaged by de-focused transmitted 
 
 ## How to use it
 
-- Generate a training dataset with BACMMAN
-- Train the network
-- Use TaLiSSman in BACMMAN for prediction
-- Fine-tuning procedure to adapt to other datasets
+- [Generate a training dataset with BACMMAN](Training-Dataset)
+- [Train the network](Training)
+- [Use TaLiSSman in BACMMAN for prediction](Use-In-BACMMAN)
+- [Fine-tuning procedure to adapt to other datasets](Fine-tuning)
