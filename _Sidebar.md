@@ -1,5 +1,6 @@
 [Home](Home)
 
 Instructions:
-- [Train TaLiSSman](Training-Dataset)
+- [Generate a training set](Training-Dataset)
+- [Train the network](Training-Dataset#train-talissman)
 - [Use TaLiSSman in BACMMAN](Use-In-BACMMAN)
