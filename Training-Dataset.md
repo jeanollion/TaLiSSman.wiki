@@ -80,7 +80,7 @@ From the `Home` panel:
   - The second one corresponds to the labeled object class, so the object class with segmented bacteria is selected.
 - Click `OK`
 - Right-click in the `Tasks to execute` panel and choose `Run all Tasks`
-<img src="wiki/resources/extract_training_set.png" width="600">
+<img src="https://www.github.com/jeanollion/TaLiSSman/wiki/resources/extract_training_set.png" width="500">
 
 # Train TaLiSSman
 
