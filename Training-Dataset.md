@@ -1,4 +1,4 @@
-# Generate a training dataset with BACMMAN
+# Tain TaLiSSman
 
 ## Input data
 ### Transmitted Light Stack
@@ -6,19 +6,19 @@ For prediction we recommend stacks of 5 slices with a 0.2µm step, in range [-0.
 This will allow to improve robustness to loss of focus and to defects in flatness of the agar-pad thanks to a data augmentation step that selects randomly 5 slices with a 0.2µm within the 25 slices.
 
 ### Labels
-TaLiSSman network is trained in a supervised way, which means labeled images<sup name="a1">[1](#f1)</sup> are required.
+TaLiSSman network is trained in a supervised way, which means labeled images (i.e. images with one distinct integer value per bacteria) are required.
 We recommend to use a constitutive cytoplasmic fluorescent marker, that can be segmented using rule-driven algorithm (e.g. as in bacmman's [example dataset2](https://github.com/jeanollion/bacmman/wiki/Example-Datasets) configuration) and manually curated.
 
 In this tutorial we will assume that this fluorescence channel is available as well as a method to segment it.
 
-## Generate Training set
+## Generate Training set with BACMMAN
 
 Note that all those steps are also detailed in the article [Ollion et al. <em>Nature Protocols</em>, 2019.](https://rdcu.be/bRSze).
 It is recommended to read it, in particular to get familiar with the notions used in bacmman (channel image, object class, pre-processing, processing pipeline, selections, etc...)
 
 ### Install bacmman with tensorflow 2 wrapper
-Follow instructions in [this page](https://github.com/jeanollion/bacmman/wiki/Installation) to install BACMMAN.
-In the Deep Learning section, follow the instructions for Tensorflow 2.x (either CPU or GPU depending on your hardware)
+- Follow instructions in [this page](https://github.com/jeanollion/bacmman/wiki/Installation) to install BACMMAN.
+- In the Deep Learning section, follow the instructions for Tensorflow 2.x (either CPU or GPU depending on your hardware)
 
 ### Configuration
 
@@ -67,7 +67,7 @@ To do so, from the `Segmentation & Tracking Results` panel:
 2. From the right-click menu, choose `Create Selection` > `Viewfield`.
 A selection named `Viewfield` will be created (if a selection with the same named was already existing, it will be overwritten) and displayed in the `Selections` panel.
 3. Right-click on the selection, choose `duplicate` and enter `train` as selection name.
-4. Repeat step 1, 2, and 3 for the validation selection (name it `eval`)
+4. Repeat steps 1, 2, and 3 for the validation selection (name it `eval`)
 
 ### Export Dataset
 This step will generate a single hdf5 file that will contain both the transmitted-light stacks and the labeled images for all the positions included in the `train` and `eval` selections previously defined.
@@ -80,7 +80,7 @@ From the `Home` panel:
   - The second one corresponds to the labeled object class, so the object class with segmented bacteria is selected.
 - Click `OK`
 - Right-click in the `Tasks to execute` panel and choose `Run all Tasks`
-![](wiki/resources/extract_training_set.gif)
+![](wiki/resources/extract_training_set.png)
 
 # Train TaLiSSman
 
@@ -91,9 +91,3 @@ From the `Home` panel:
 - Follow instructions on the notebook to train a TaLiSSman network  
 - In the `Export` section the commands will export the trained weights to a zip file, download the zip file and extract it.
 - See [this tutorial](https://github.com/jeanollion/TaLiSSman/wiki/Use-In-BACMMAN) to use TaLiSSman in BACMMAN.
-
----
-***Footnotes***
-
-[<b name="f1">1</b>](#a1) Images with one distinct integer value per bacteria.
----

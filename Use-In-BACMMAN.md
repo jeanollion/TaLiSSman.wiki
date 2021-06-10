@@ -1,8 +1,8 @@
 # Use TaLiSSman in BACMMAN
 
 ## Install bacmman with tensorflow 2 wrapper
-Follow instructions in [this page](https://github.com/jeanollion/bacmman/wiki/Installation) to install BACMMAN.
-In the Deep Learning section, follow the instructions for Tensorflow 2.x (either CPU or GPU depending on your hardware)
+- Follow instructions in [this page](https://github.com/jeanollion/bacmman/wiki/Installation) to install BACMMAN.
+- In the Deep Learning section, follow the instructions for Tensorflow 2.x (either CPU or GPU depending on your hardware)
 
 ## Configuration
 
