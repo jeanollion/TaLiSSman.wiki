@@ -94,4 +94,6 @@ From the `Home` panel:
 
 ---
 ***Footnotes***
+
 [<b name="f1">1</b>](#a1) Images with one distinct integer value per bacteria.
+---
