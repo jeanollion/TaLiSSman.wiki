@@ -25,7 +25,7 @@ It is recommended to read it, in particular to get familiar with the notions use
 - If not already done, from the `Home` tab: right-click on `Working Directory` and choose a folder that will contain the data.
 - Create a new _dataset_ using the provided configuration template:
  - From the menu `Dataset` select `New dataset from Github`
- - In the github credentials enter `jeanollion` as username and press `enter`
+ - In the github credentials enter `jeanollion` as username (first text area) and click on `Connect`
  - Choose the configuration: `TaLiSSman` > `training`
  - Click `Ok`.
 - This configuration includes a deep learning denoising step. To download the model weights:

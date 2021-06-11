@@ -14,8 +14,8 @@
  - Click `Ok`.
 - Download the trained model weights:
  - From the `Import` menu choose `DL Model Library`
- - Enter the github credentials and click on `Connect`
- - Unfold the corresponding, double click on the link. If a web browser does not open automatically, the link will be copied to the clipboard, paste it into a web browser.
+ - Enter the `jeanollion` in the first area of the github credentials and click on `Connect`
+ - Unfold `TaLiSSman` > `bact_TL`, double click on the link. If a web browser does not open automatically, the link will be copied to the clipboard, paste it into a web browser.
  - Download and unzip the weights to a folder named `DLModels` located in the `Working Directory` previously set.
 
 ## Import data and run
