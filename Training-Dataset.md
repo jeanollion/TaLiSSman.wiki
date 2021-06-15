@@ -33,7 +33,7 @@ It is recommended to read it, in particular to get familiar with the notions use
  - From the `Import` menu choose `DL Model Library`  
  - If necessary: In the github credentials enter `jeanollion` as username and press `enter`
  - Unfold the item: `TaLiSSman` > `bacteria denoising`, double click on the link. If a web browser does not open automatically, the link will be copied to the clipboard, paste it into a web browser.
- - Download and unzip the weights to a folder named `DLModels` located in the `Working Directory` previously set.
+ - Download and unzip the weights into a folder named `DLModels` located in the `Working Directory` previously set.
  - Close the `DL Model Library`
 
 _Note:_
@@ -42,7 +42,7 @@ In this example configuration template is stored on a github account, which allo
 ### Import data and run
 - [Download the example dataset](https://drive.google.com/uc?export=download&id=1FQ8Ksvjzhl_vHjdVg2_ze-AHoAIsIkt0) and unzip the example dataset.
 - Import images using the command `Run` > `Import/re-link Images` and select the folder containing the images. The 4 imported positions will be displayed in the `Position` panel of the `Home` tab.
-- Run _Pre-Processing_ and _Segmentation_: in the `Home` tab, select those actions in the `Tasks` panel, and use the command `Run` > `Run Selected Tasks`
+- Run _Pre-Processing_ and _Segmentation_: in the `Home` tab, select `Pre-Processing` and `Segmentation and Tracking` in the `Tasks` panel, and use the command `Run` > `Run Selected Tasks`
 
 _Notes:_
 - If the image format differs, refer to the [documentation](https://github.com/jeanollion/bacmman/wiki/Image-Import) to configure the import method.
