@@ -78,8 +78,8 @@ To do so, from the `Segmentation & Tracking Results` panel:
 1. select all the positions that will be included in the training selection.
 2. From the right-click menu, choose `Create Selection` > `Viewfield`.
 A selection named `Viewfield` will be created (if a selection with the same named was already existing, it will be overwritten) and displayed in the `Selections` panel.
-3. Right-click on the selection, choose `duplicate` and enter `train` as selection name.
-4. Repeat steps 1, 2, and 3 for the validation selection (name it `eval`)
+3. Right-click on the selection, choose `duplicate` and enter `train` as selection name (this name must match the name set in the parameter `training_selection_name` of the training notebook).
+4. Repeat steps 1, 2, and 3 for the validation selection (name it `eval`: this name must match the name set in the parameter `validation_selection_name` of the training notebook)
 
 ### Export Dataset
 This step will generate a single hdf5 file that will contain both the transmitted-light stacks and the labeled images for all the positions included in the `train` and `eval` selections previously defined.
