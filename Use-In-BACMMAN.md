@@ -2,7 +2,7 @@
 
 ## Install bacmman with tensorflow 2 wrapper
 - Follow instructions in [this page](https://github.com/jeanollion/bacmman/wiki/Installation) to install BACMMAN.
-- In the Deep Learning section, follow the instructions for Tensorflow 2.x (either CPU or GPU depending on your hardware)
+- In the Deep Learning section, follow the instructions for Tensorflow 2.x with CPU support (GPU is for advanced users)
 - Start BACMMAN from the menu `Plugins` > `BACMMAN` > `BACteria in Mother Machine ANalyzer`
 
 ## Configuration
