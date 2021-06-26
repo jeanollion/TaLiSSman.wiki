@@ -71,8 +71,8 @@ In this step, we will correct segmentation errors manually:
 ## Export Training Set
 ### Create Selections
 [Selections](https://github.com/jeanollion/bacmman/wiki/Selections) are sub-populations of segmented object.
-To export the training dataset, we will create two distinct selections, one for training and one for validation. 
-Validation should represent around 25% of the total dataset. Those two selection should be mutually exclusive. 
+To export the training dataset, we will create two distinct selections, one for training and one for validation.
+Validation should represent around 25% of the total dataset. Those two selection should be mutually exclusive.
 These selections will contain the parent object of bacteria (i.e. the segmented objects that contain the bacteria), in this case the whole viewfield.
 
 To do so, from the `Segmentation & Tracking Results` panel:
@@ -91,6 +91,7 @@ From the `Home` panel:
   - Right-click on the different items of the right panel to modify them.
   - The first extracted feature corresponds to the transmitted-light stack, so the object class associated to the corresponding channel is selected.
   - The second one corresponds to the labeled object class, so the object class with segmented bacteria is selected.
+  - Choose an output file that do not exist yet. Note that on macosx, one may need to create an empty file first and select it. 
 - Click `OK`
 - Right-click in the `Tasks to execute` panel and choose `Run all Tasks`
 <p align="center">
