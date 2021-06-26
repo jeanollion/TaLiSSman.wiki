@@ -91,7 +91,7 @@ From the `Home` panel:
   - Right-click on the different items of the right panel to modify them.
   - The first extracted feature corresponds to the transmitted-light stack, so the object class associated to the corresponding channel is selected.
   - The second one corresponds to the labeled object class, so the object class with segmented bacteria is selected.
-  - Choose an output file that do not exist yet. Note that on macosx, one may need to create an empty file first and select it. 
+  - Choose an output file that do not exist yet. Note that on macosx, one may need to create an empty file first and select it.
 - Click `OK`
 - Right-click in the `Tasks to execute` panel and choose `Run all Tasks`
 <p align="center">
@@ -102,7 +102,7 @@ From the `Home` panel:
 
 - In this tutorial training will be performed using google-colab a service that provides free GPUs for a limited time, thus a google account is required.
 - The previously generated dataset should be uploaded to a google drive, and shared publicly.
-- Follow [this link](https://colab.research.google.com/gist/jeanollion/d0c8436040ffa1c0caa18e2425d7a3d2/talissman_training.ipynb).
+- Follow [this link](https://colab.research.google.com/gist/jeanollion/d0c8436040ffa1c0caa18e2425d7a3d2/talissman_training.ipynb) to open the notebook.
 - From the `File` menu choose `Save Copy in Drive`
 - Follow instructions on the notebook to train a TaLiSSman network  
 - In the `Export` section the commands will export the trained weights to a zip file, download the zip file and extract it.
