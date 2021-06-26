@@ -52,7 +52,7 @@ _Notes:_
 
 ### Display Results
 From the `Data Browsing` tab:
-- Right-click on a position, select Open `Kymograph` > `BacteriaTL_5s2`.
+- Right-click on a position, select Open `Kymograph` > `BacteriaFluo`.
 - The position will be displayed and segmented objects can be selected interactively.
 - Press `ctrl + A` to display all segmented objects.
 
@@ -71,7 +71,8 @@ In this step, we will correct segmentation errors manually:
 ## Export Training Set
 ### Create Selections
 [Selections](https://github.com/jeanollion/bacmman/wiki/Selections) are sub-populations of segmented object.
-To export the training dataset, we will create two distinct selections, one for training and one for validation.
+To export the training dataset, we will create two distinct selections, one for training and one for validation. 
+Validation should represent around 25% of the total dataset. Those two selection should be mutually exclusive. 
 These selections will contain the parent object of bacteria (i.e. the segmented objects that contain the bacteria), in this case the whole viewfield.
 
 To do so, from the `Segmentation & Tracking Results` panel:
