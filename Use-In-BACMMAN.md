@@ -9,16 +9,16 @@
 
 - If not already done, from the `Home` tab: right-click on `Working Directory` and choose a folder that will contain the data.
 - Create a new _dataset_ using the provided configuration template:
- - From the menu `Dataset` select `New dataset from Github`
- - In the github credentials enter `jeanollion` as username and press `enter`
- - Choose the configuration: `TaLiSSman` > `prediction`
- - Click `Ok`.
+  - From the menu `Dataset` select `New dataset from Github`
+  - In the github credentials enter `jeanollion` as username and press `enter`
+  - Choose the configuration: `TaLiSSman` > `prediction`
+  - Click `Ok`.
 - Download the trained model weights:
- - From the `Import` menu choose `DL Model Library`
- - Enter the `jeanollion` in the first area of the github credentials and click on `Connect`
- - Unfold `TaLiSSman` > `bact_TL`, double click on the link. If a web browser does not open automatically, the link will be copied to the clipboard, paste it into a web browser.
- - Download and unzip the weights into a folder named `DLModels` located in the `Working Directory` previously set.
- - Close the `DL Model Library`
+  - From the `Import` menu choose `DL Model Library`
+  - Enter the `jeanollion` in the first area of the github credentials and click on `Connect`
+  - Unfold `TaLiSSman` > `bact_TL`, double click on the link. If a web browser does not open automatically, the link will be copied to the clipboard, paste it into a web browser.
+  - Download and unzip the weights into a folder named `DLModels` located in the `Working Directory` previously set.
+  - Close the `DL Model Library`
 
 ## Import data and run
 - [Download the example dataset](https://drive.google.com/uc?export=download&id=1FQ8Ksvjzhl_vHjdVg2_ze-AHoAIsIkt0) and unzip the example dataset.
@@ -35,7 +35,7 @@ From the `Data Browsing` tab:
 - The position will be displayed and segmented objects can be selected interactively.
 - Press `ctrl + A` to display all segmented objects.
 
-Important notes:
+_Notes:_
 - Shortcut list is available with `F1` key
 - Shortcut for QWERTY keyboard layout can be set from the menu `Help` > `Shortcut Preset` 
 
