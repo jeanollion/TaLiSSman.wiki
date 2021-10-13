@@ -35,6 +35,10 @@ From the `Data Browsing` tab:
 - The position will be displayed and segmented objects can be selected interactively.
 - Press `ctrl + A` to display all segmented objects.
 
+Important notes:
+- Shortcut list is available with `F1` key
+- Shortcut for QWERTY keyboard layout can be set from the menu `Help` > `Shortcut Preset` 
+
 ## Adjust Configuration
 From the `Configuration Test` tab:
 - Select the `Processing` step
