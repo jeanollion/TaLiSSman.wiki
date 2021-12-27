@@ -12,6 +12,8 @@ Segmentation of bacteria growing on agar-pads, imaged by de-focused transmitted 
 | :---:         |          :---: |          :---: |
 | <img src="wiki/resources/inputStackREV.gif" width="400"> | <img src="wiki/resources/edm.png" width="400">    | <img src="wiki/resources/outputStackREV.gif" width="400"> |
 
+samples provided by Daniel Thédié, El Karoui Lab, University of Edinburg
+
 ### Network architecture:
 - Based on U-net
 - At first layer, Z-axis is both:
